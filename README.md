@@ -1,7 +1,8 @@
-# Assignment Tracker
+# Hourglass
 
-A simple, open-source tool for tracking school and work assignments — with both a
-command-line interface (CLI) and a graphical interface (GUI) sharing one core.
+A simple, open-source assignment tracker — with both a command-line interface (CLI)
+and a graphical interface (GUI) sharing one core. Hourglass keeps an eye on what's
+due before time runs out.
 
 ## Goals
 

@@ -53,13 +53,16 @@ An **Assignment** has:
 Command sketch (final syntax TBD in implementation):
 
 ```
-at add "Read chapter 4" --course Biology --due 2026-07-01 --priority high
-at list --due-soon
-at list --course Biology --status todo
-at done <id>
-at edit <id> --due 2026-07-03
-at rm <id>
+hourglass add "Read chapter 4" --course Biology --due 2026-07-01 --priority high
+hourglass list --due-soon
+hourglass list --course Biology --status todo
+hourglass done <id>
+hourglass edit <id> --due 2026-07-03
+hourglass rm <id>
 ```
+
+> The binary is `hourglass`. A short alias (e.g. `hg`) is tempting but collides with
+> Mercurial; a shorter alias will be decided in Phase 0.
 
 - Sensible defaults; works with no flags for the common case.
 - Machine-readable output option (e.g. `--json`) for scripting.

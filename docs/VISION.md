@@ -9,7 +9,8 @@ something that is fast, private, and does exactly one thing well.
 
 ## What we're building
 
-A small, open-source **assignment tracker** with two faces over one shared core:
+**Hourglass** — a small, open-source **assignment tracker** with two faces over one
+shared core:
 
 - A **CLI** for adding, listing, and completing assignments without leaving the terminal.
 - A **GUI** for browsing, editing, and getting an at-a-glance view of what's due.
