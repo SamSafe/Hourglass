@@ -4,10 +4,6 @@ Design for a local-first assignment tracker with a desktop interface and command
 
 [Requirements](docs/REQUIREMENTS.md) · [Architecture](docs/ARCHITECTURE.md)
 
-A simple, open-source assignment tracker — with both a command-line interface (CLI)
-and a graphical interface (GUI) sharing one core. Hourglass keeps an eye on what's
-due before time runs out.
-
 ## Goals
 
 - **Simple**: minimal concepts (assignments, due dates, status). No accounts, no cloud required.
